@@ -113,7 +113,8 @@ three.js是以webgl为基础的库，封装了一些3D渲染需求中重要的�
 
 - [三种方法创建3D粒子效果](https://varun.ca/three-js-particles)
 - [three-seed](https://github.com/edwinwebb/three-seed/) - three.js starter project with ES6 and Webpack
-- [The Aviator](https://tympanus.net/codrops/2016/04/26/the-aviator-animating-basic-3d-scene-threejs/) - the-aviator-animating-basic-3d-scene-threejs
+- [The Aviator](https://tympanus.net/codrops/2016/04/26/the-aviator-animati
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - 8,573+ 免费可商用的 CC0 1.0 GLB 3D 模型库与 Three.js 技能包（[mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)）。ng-basic-3d-scene-threejs/) - the-aviator-animating-basic-3d-scene-threejs
 - [Infinite Tubes](https://tympanus.net/codrops/2017/05/09/infinite-tubes-with-three-js/)
 - [Decorative WebGL Backgrounds](https://tympanus.net/codrops/2017/11/28/decorative-webgl-backgrounds/)
 - [egraether - Demos](http://egraether.com)
