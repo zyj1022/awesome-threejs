@@ -83,6 +83,7 @@ three.js是以webgl为基础的库，封装了一些3D渲染需求中重要的�
 - [使用 header-tracker 和 webRTC](http://learningthreejs.com/blog/2013/03/12/move-a-cube-with-your-head/)
 - [Intro to WebGL with Three.js](http://davidscottlyons.com/threejs/presentations/frontporch14/#slide-0)
 - [Google+ 关于 threejs 的文章发布](https://plus.google.com/+ThreejsOrg)
+- [Three.js Mobile DPR Clamping & GLB Optimization](https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization) - Practical guide to clamping DPR (1.5-2.0), IntersectionObserver pauses, and GLB packing
 
 ## Threejs 相关的库
 
