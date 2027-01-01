@@ -128,6 +128,7 @@ three.js是以webgl为基础的库，封装了一些3D渲染需求中重要的�
 - [voxelpainter](https://threejs.org/examples/webgl_interactive_voxelpainter.html)
 - [tunnel-effect](http://learningthreejs.com/blog/2012/01/11/tunnel-effect/)
 - [Altered earth](http://alteredqualia.com/xg/examples/earth_bathymetry.html)
+- [BotsTest AI Lab](https://ai.botstest.com/) - 基于 Three.js WebGL 与 MuJoCo 4.2.0 WASM / Rapier3D WASM / Cannon-es 三物理引擎的免费浏览器端 3D 机器人仿真平台，内置 74 款机器人与 35 个交互场景。
 
 ## 相关书籍资料
 
